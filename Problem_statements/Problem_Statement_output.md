@@ -57,5 +57,21 @@ Q4) How does customer satisfaction change when customers experience both above-a
 When above-average freight costs combine with delivery delays, most orders receive a low score (1,764 vs. 375 excellent), whereas delivering on time or early flips the outcome to overwhelmingly excellent reviews (14,240).
 
 $$\text{Freight Cost Status} = \begin{cases} \text{Above Avg} & \text{if } \sum(\text{Freight Cost}) > \text{AVG}\left(\sum(\text{Freight Cost})\right) \\ \text{Below Avg} & \text{if } \sum(\text{Freight Cost}) < \text{AVG}\left(\sum(\text{Freight Cost})\right) \\ \text{Normal avg} & \text{otherwise} \end{cases}$$
-```[cite: 15]
+
+
+**Questions:**
+Q5) How does seller-to-customer distance relate to delivery delays and customer satisfaction?
+
+**Output:**
+| distance_tier | Early/On time | Late / Undelivered | Total_Reviews | avg_review_score |
+| :--- | :--- | :--- | :--- | :--- |
+| Local | 25495 | 1614 | 27109 | 4.24 |
+| Regional | 39084 | 3667 | 42751 | 4.09 |
+| Long distance | 15915 | 1529 | 17444 | 4.06 |
+| Remote | 8075 | 1422 | 9497 | 3.93 |
+
+**Key insights:**
+As seller-to-customer distance increases from Local to Remote, the share of late or undelivered orders climbs steadily and average review scores drop from 4.24 down to 3.93.
+
+*Note: Distance tiers are grouped by `max_distance_km` as Local (0–250 km), Regional (251–750 km), Long distance (751–1500 km), and Remote (>1500 km).*
 
