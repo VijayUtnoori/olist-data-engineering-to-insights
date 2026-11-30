@@ -19,8 +19,5 @@ How does customer satisfaction change when customers experience both above-avera
 ### Q5. Seller Distance + Delivery Delays
 How does seller-to-customer distance relate to delivery delays and customer satisfaction?
 
-### Q6. High Freight + Late Delivery by Category
-Which product categories have customers paying higher-than-average freight costs while also experiencing late deliveries, and what customer satisfaction scores do they receive?
-
-### Q7. Regional Satisfaction Trends
+### Q6. Regional Satisfaction Trends
 Which geographic regions experience the largest changes in customer satisfaction across years and quarters, and are these changes associated with delivery delays or freight costs?
