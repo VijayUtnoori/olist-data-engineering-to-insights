@@ -30,6 +30,10 @@ Q2) How does the combination of freight cost and delivery performance affect cus
 **Key insights:**
 Low freight value drives the highest order volume and excellent reviews when delivered early (54,060), while high freight paired with delays results in mostly low scores (96).
 
+--Q3)-How does customer satisfaction vary across geographic regions, and how do delivery performance and freight cost contribute to these regional differences?
+
+
+
 
 **Questions:**
 Q4) How does customer satisfaction change when customers experience both above-average freight costs and delivery delays?
