@@ -31,3 +31,31 @@ Q2) How does the combination of freight cost and delivery performance affect cus
 Low freight value drives the highest order volume and excellent reviews when delivered early (54,060), while high freight paired with delays results in mostly low scores (96).
 
 
+**Questions:**
+Q4) How does customer satisfaction change when customers experience both above-average freight costs and delivery delays?
+
+**Output:**
+| Freight_Cost_Status | delivery_status | score_status | Total_Orders |
+| :--- | :--- | :--- | :--- |
+| Above Avg | Delay | Average_score | 502 |
+| Above Avg | Delay | Excellent_score | 375 |
+| Above Avg | Delay | Low_score | 1764 |
+| Above Avg | On time/Early | Average_score | 7119 |
+| Above Avg | On time/Early | Excellent_score | 14240 |
+| Above Avg | On time/Early | Low_score | 3308 |
+| Below Avg | Delay | Average_score | 1068 |
+| Below Avg | Delay | Excellent_score | 835 |
+| Below Avg | Delay | Low_score | 3552 |
+| Below Avg | On time/Early | Average_score | 18112 |
+| Below Avg | On time/Early | Excellent_score | 40939 |
+| Below Avg | On time/Early | Low_score | 4851 |
+| Normal avg | Delay | Average_score | 25 |
+| Normal avg | Delay | Excellent_score | 26 |
+| Normal avg | Delay | Low_score | 85 |
+
+**Key insights:**
+When above-average freight costs combine with delivery delays, most orders receive a low score (1,764 vs. 375 excellent), whereas delivering on time or early flips the outcome to overwhelmingly excellent reviews (14,240).
+
+$$\text{Freight Cost Status} = \begin{cases} \text{Above Avg} & \text{if } \sum(\text{Freight Cost}) > \text{AVG}\left(\sum(\text{Freight Cost})\right) \\ \text{Below Avg} & \text{if } \sum(\text{Freight Cost}) < \text{AVG}\left(\sum(\text{Freight Cost})\right) \\ \text{Normal avg} & \text{otherwise} \end{cases}$$
+```[cite: 15]
+
