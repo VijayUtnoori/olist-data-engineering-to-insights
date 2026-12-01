@@ -64,7 +64,7 @@
 | `review_sk` | `ROW_NUMBER() OVER (ORDER BY review_id)` | Generates a sequential review surrogate key. |
 | `created_at` | `review_creation_date` | Standardizes the review creation timestamp name. |
 | `answered_at` | `review_answer_timestamp` | Standardizes the review response timestamp name. |
-| `score_status` | `CASE` based on `review_score` | Classifies scores: 5 = `Excellent_score`; 3–4 = `Average_score`; other non-NULL scores = `Low_score`; |
+| `score_status` | `CASE` based on `review_score` | Classifies scores: 5 = `Excellent_score`; 3–4 = `Average_score`; 1-2 scores = `Low_score`; |
 | `replay_days` | `DATEDIFF(DAY, review_creation_date, review_answer_timestamp)` | Calculates elapsed days between review creation and response. |
 
 ## 7. `gold.fact_payments`
