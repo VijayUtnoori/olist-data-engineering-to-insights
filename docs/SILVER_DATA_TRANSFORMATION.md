@@ -68,38 +68,6 @@ The Silver layer contains cleaned, standardized, and validated data transformed 
 - Separated invalid records into `silver.olist_order_items_rejected`.
 - Preserved rejection reasons for future investigation.
 - **Grain:** One row per `(order_id, order_item_id)`.
-- **Bronze records:** 112,650.
-- **Rejected item records:** 4,049.
-- **Expected valid item records:** 108,601.
-
-## 7. Rejected Data Summary
-
-| Rejected table | Records |
-|---|---:|
-| `silver.olist_orders_rejected` | 4,338 |
-| `silver.olist_order_items_rejected` | 4,049 |
-
-### Rejected Order Items – Financial Summary
-
-| Metric | Amount (BRL) |
-|---|---:|
-| Rejected item price | 546,802.11 |
-| Rejected freight | 86,266.78 |
-| Total rejected value | 633,068.89 |
-
-*Rejected monetary value represents the value associated with excluded records, not necessarily lost revenue.*
-
-## 8. Silver Layer Completion
-
-- Bronze layer preserved without modification.
-- Silver tables cleaned, standardized and validated.
-- Table grains and key uniqueness checked.
-- Referential integrity investigated.
-- Rejected records preserved separately with rejection reasons.
-- Original source records retained for auditability.
-
-**Next Phase:** Gold Layer – Dimensional Modeling, Fact Tables, Dimension Tables and Business-Ready Data for Power BI.
-
 
 ## Summary
 
