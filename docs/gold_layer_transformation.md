@@ -90,21 +90,6 @@
 | `freight_ratio_pct` | `ROUND((freight_value / NULLIF(price, 0)) * 100, 2)` | Calculates freight as a percentage of item price. |
 | `is_high_freight` | `CASE WHEN freight_value / NULLIF(price, 0) >= 0.30 THEN 1 ELSE 0 END` | Flags items where freight is at least 30% of the item price. `1` = high freight; `0` = not high freight. |
 
-## 9. `gold.dim_date`
-
-| Derived Column | Logic / Formula | Purpose |
-|---|---|---|
-| `date_key` | `YEAR(full_date) * 10000 + MONTH(full_date) * 100 + DAY(full_date)` | Creates an integer date key in `YYYYMMDD` format. |
-| `calendar_year` | `YEAR(full_date)` | Extracts the calendar year. |
-| `calendar_month` | `MONTH(full_date)` | Extracts the month number. |
-| `month_name` | `DATENAME(MONTH, full_date)` | Extracts the month name. |
-| `calendar_quarter` | `DATEPART(QUARTER, full_date)` | Extracts the calendar quarter. |
-| `day_of_month` | `DAY(full_date)` | Extracts the day of the month. |
-| `day_name` | `DATENAME(WEEKDAY, full_date)` | Extracts the weekday name. |
-| `is_weekend` | `CASE WHEN DATENAME(WEEKDAY, full_date) IN ('Saturday', 'Sunday') THEN 1 ELSE 0 END` | Flags weekends as `1` and weekdays as `0`. |
-
-**Date range:** 2016-01-01 to 2018-12-31.
-
 
 ### 9. `gold.vw_order_item_logistics`
 
