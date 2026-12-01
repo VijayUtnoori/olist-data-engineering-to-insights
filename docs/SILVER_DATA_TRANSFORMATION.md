@@ -39,24 +39,20 @@ The Silver layer contains cleaned, standardized, and validated data transformed 
 - Validated product ID uniqueness and category translation table uniqueness.
 - **Grain:** One row per `product_id`.
 
-## 5. Orders (`silver.olist_orders`)
+### 5. Orders (`silver.olist_orders`)
 
-- Cleaned order IDs and customer IDs.
-- Standardized order status into lowercase.
-- Converted order timestamps into `DATETIME2` and estimated delivery dates into `DATE`.
-- Applied mandatory field validation:
-  - `order_id` must not be NULL or empty.
-  - `order_purchase_timestamp` must not be NULL.
-  - `order_delivered_customer_date` must not be NULL.
-- Applied chronological validation:
-  - Purchase must not occur after approval.
-  - Approval must not occur after carrier handoff, when both exist.
-  - Carrier handoff must not occur after customer delivery, when both exist.
-- Preserved NULL approval and carrier timestamps.
-- Separated invalid records into `silver.olist_orders_rejected`, including rejection reasons.
-- **Grain:** One row per `order_id`.
-- **Expected valid records:** 95,103.
-- **Rejected records:** 4,338.
+* Cleaned order IDs and customer IDs by trimming whitespace, stripping double quotes, and converting empty strings to `NULL`.
+* Standardized `order_status` into lowercase.
+* Converted order timestamps into `DATETIME2(0)` and estimated delivery dates into `DATE` using `TRY_CAST`.
+* Applied mandatory field validation:
+  * `order_id` must not be `NULL` or empty.
+* Applied date-level chronological validation (when both timestamps exist):
+  * Purchase must not occur after approval, carrier handoff, or customer delivery.
+  * Approval must not occur after carrier handoff or customer delivery.
+  * Carrier handoff must not occur after customer delivery.
+  * Estimated delivery date must not be earlier than the carrier handoff date.
+* Preserved `NULL` timestamps for incomplete or in-transit orders.
+* **Grain:** One row per `order_id`.
 
 ## 6. Order Items (`silver.olist_order_items`)
 
