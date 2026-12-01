@@ -76,6 +76,14 @@ The Silver layer contains cleaned, standardized, and validated data transformed 
 * Cast `payment_sequential` and `payment_installments` to `INT`, and `payment_value` to `DECIMAL(10,2)`.
 * **Grain:** One row per payment transaction (`order_id` + `payment_sequential`).
 
+  ### 8. Order Reviews (`silver.olist_order_reviews`)
+
+* Cleaned `review_id` and `order_id` by stripping double quotes, and replaced missing comment titles and messages with `'Not submitd'` and `'Not commented'`.
+* Cast `review_score` to `INT`, `review_creation_date` to `DATE`, and `review_answer_timestamp` to `DATETIME2(0)`.
+* Filtered for non-null `review_id`, valid scores (`1`–`5`), non-null dates, and ensured `review_creation_date <= review_answer_timestamp`.
+* Deduplicated records per `review_id` using `ROW_NUMBER()` ordered by latest `review_creation_date`.
+* **Grain:** One row per unique `review_id`.
+
 ## Summary
 
 The Silver layer transformations focus on:
