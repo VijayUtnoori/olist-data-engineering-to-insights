@@ -69,6 +69,13 @@ The Silver layer contains cleaned, standardized, and validated data transformed 
 - Preserved rejection reasons for future investigation.
 - **Grain:** One row per `(order_id, order_item_id)`.
 
+  ## 7 Order Payments (`silver.olist_order_payments`)
+
+* Cleaned `order_id` by stripping double quotes and filtered out `NULL` order records.
+* Standardized `payment_type` to lowercase and mapped values (`boleto` $\rightarrow$ `bank_slip`, `not_defined` $\rightarrow$ `unknown`).
+* Cast `payment_sequential` and `payment_installments` to `INT`, and `payment_value` to `DECIMAL(10,2)`.
+* **Grain:** One row per payment transaction (`order_id` + `payment_sequential`).
+
 ## Summary
 
 The Silver layer transformations focus on:
