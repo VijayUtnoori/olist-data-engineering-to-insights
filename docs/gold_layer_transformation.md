@@ -105,6 +105,14 @@
 
 **Date range:** 2016-01-01 to 2018-12-31.
 
+
+### 9. `gold.vw_order_item_logistics`
+
+| Derived Column | Logic / Formula | Purpose |
+| :--- | :--- | :--- |
+| `distance_km` | `2 * 6371.0 * ASIN(SQRT(h.a))` *(where `h.a = POWER(SIN(RADIANS(seller_lat - customer_lat) / 2), 2) + COS(RADIANS(customer_lat)) * COS(RADIANS(seller_lat)) * POWER(SIN(RADIANS(seller_lng - customer_lng) / 2), 2)`)* | Calculates straight-line distance in kilometers between customer and seller coordinates using the Haversine formula. |
+| `distance_status` | `CASE` checks for missing keys, `NULL`s, and coordinate bounds | Flags whether the distance is valid or identifies missing/invalid coordinate records. |
+
 ---
 
 ## Important Notes
