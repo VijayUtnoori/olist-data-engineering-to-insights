@@ -1,4 +1,4 @@
-# Page 1: Executive Summary — Revenue & Operations
+# Page 1: Olist Marketplace Executive Summary
 
 **TL;DR:** Across 2016–2018, Olist scaled from an early launch phase (**R$ 50.77K**) into a **R$ 15.56M** marketplace (**R$ 3.89M** est. profit) across **98K** orders, with **64.4%** of revenue concentrated in Brazil’s populous Southeast region and operational fulfillment improving from **83.4%** to **98.1%**.
 
