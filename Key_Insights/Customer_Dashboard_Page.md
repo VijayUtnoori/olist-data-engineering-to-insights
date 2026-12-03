@@ -1,37 +1,32 @@
 # Page 2: Customer Behavior, Geography & Retention
 
-**TL;DR:** Olist scaled its active buyer base from **313** in 2016 to **51K** in 2018 while maintaining a remarkably consistent Customer Lifetime Value (**R$ 162.20 → R$ 163.45**). While the **Southeast** drives volume (**~63.4%** revenue share), **Northern** buyers consistently post **40%–60% higher CLV** due to larger basket sizes—though overall repeat purchase rates remain low (**peaking at 2.84% in 2017 before dipping to 2.19% in 2018**).
+**TL;DR:** Across 2016–2018, Olist grew to **94,540 unique customers** with an overall CLV of **R$ 164.57** and a **3.08% repeat purchase rate**. While the **Southeast** brings the highest customer volume (**65K buyers**, **64.46%** revenue share), **Northern** buyers spend **48% more per person** (**R$ 229.31** vs. **R$ 154.87**), and **Credit Cards** power over **70%** of payments across all order sizes[cite: 2].
 
 ### Data Scope & Assumptions
-* **Unique Customer Identification:** Calculated using `customer_unique_id` (rather than transaction-level `customer_id`) to accurately track repeat purchases across separate orders.
-* **Customer Lifetime Value (CLV):** Defined as average recognized revenue generated per unique active customer within the selected period (`Recognized Revenue ÷ Unique Customers`).
-* **Payment Value Tiering:** Transaction payments are segmented into three brackets:
-  * **High Value:** `≥ R$ 1,000`
-  * **Medium Value:** `R$ 500 – R$ 999.99`
-  * **Low Value:** `< R$ 500`
-* **Dynamic Regional Hierarchy:** States are mapped to Brazil's 5 macro-regions (`Southeast, South, Northeast, Central-West, North`) with interactive cross-filtering enabled so selecting any region dynamically filters the top 4–5 contributing states within that region.
+* **Unique Customers:** Counted via `customer_unique_id` (not order-level `customer_id`) to track repeat buyers accurately.
+* **Customer Lifetime Value (CLV):** Average recognized revenue per unique customer (`Recognized Revenue ÷ Unique Customers`).
+* **Payment Value Tiers:** Grouped into **High** (`≥ R$ 1,000`), **Medium** (`R$ 500–999.99`), and **Low** (`< R$ 500`).
+* **Dynamic Region Filter:** States map to Brazil's 5 macro-regions; clicking any region dynamically filters the top 4–5 states inside it.
 
 ---
 
-### Year-over-Year Customer & Retention Trajectory
+### Performance Snapshot (2016–2018)
 
-| Metric / Dimension | 2016 (Launch) | 2017 (Scale-Up) | 2018 (Jan–Sep Peak) | Key Trend / Takeaway |
+| Metric | 2016 | 2017 | 2018 (Jan–Sep) | Overall (3 Years) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Unique Customers** | 313 | 43K | 51K | **163× buyer expansion** from 2016 to 2018 |
-| **Overall CLV** | R$ 162.20 | R$ 163.36 | R$ 163.45 | **Flat per-buyer spend** (~R$ 163 across all years) |
-| **Repeat Purchase Rate** | 0.96% | 2.84% | 2.19% | Peaked in 2017; **softened by 65 bps** in 2018 |
-| **Southeast CLV / Share** | R$ 152.31 (60.0%) | R$ 154.15 (63.44%) | R$ 163.39 (63.44%) | High volume, lower-to-mid ticket baskets |
-| **North CLV** | R$ 248.06 (6 buyers) | R$ 221.18 (1K buyers) | R$ 233.56 (1K buyers) | **43%–63% higher CLV** than Southeast buyers |
+| **Unique Customers** | 313 | 43K | 51K | **94,540** |
+| **Customer Lifetime Value** | R$ 162.20 | R$ 163.36 | R$ 163.45 | **R$ 164.57** |
+| **Repeat Purchase Rate** | 0.96% | 2.84% | 2.19% | **3.08%** |
+| **Southeast Share / CLV** | 60.0% / R$ 152.31 | 63.44% / R$ 154.15 | 63.44% / R$ 163.39 | **64.46% / R$ 154.87** |
+| **North Customers / CLV** | 6 / R$ 248.06 | 1K / R$ 221.18 | 1K / R$ 233.56 | **2K / R$ 229.31** |
 
 ---
 
-### Key Analytical Insights
+### Key Insights
 
-* **The Volume vs. Value Regional Split (Southeast vs. North):**
-  * **Southeast = High-Frequency Mass Market:** Anchored by **São Paulo** (R$ 2.46M in 2017; R$ 133.69 CLV in 2016) and **Rio de Janeiro** (R$ 1.03M in 2017), the Southeast generates **63.44%** of marketplace revenue in both 2017 and 2018, driven by high order density in *Bed, Bath & Table*, *Sports & Leisure*, and *Health & Beauty*.
-  * **North & Northeast = High-Ticket Underserved Markets:** Despite having ~1K buyers per year in 2017–2018, **North** customers (led by states like *Pará* and *Roraima* in 2016) posted a CLV of **R$ 221.18** (2017) and **R$ 233.56** (2018)—alongside **R$ 209.20** in the **Northeast** (2018). Customers outside the Southeast buy less frequently due to higher shipping friction, so they consolidate purchases into higher-value electronics, telephony, and home items.
-* **Chronic Low Retention & 2018 Repeat Rate Dip:** Olist operates primarily as a transactional acquisition engine rather than a retention-led marketplace. After climbing from **0.96%** (2016) to **2.84%** (2017), the repeat purchase rate dipped to **2.19%** in 2018—signaling that rapid top-of-funnel customer acquisition outpaced post-purchase loyalty.
-* **Credit Cards Unlock High-Ticket Conversions:** Payment behavior is heavily bifurcated by order size. While **Low-Value (`< R$ 500`)** and **Medium-Value (`R$ 500–999`)** transactions rely on a mix of **Credit Card** (72.9% in low-tier) and **Boleto / Bank Slip** (21.9% in low-tier; 40% in mid-tier), **High-Value (`≥ R$ 1,000`)** purchases are **100% Credit Card-driven**—reflecting Brazilian consumers' reliance on credit card installment plans (*parcelamento*) for big-ticket orders.
+* **High Volume in Southeast vs. High Spend in North:** The **Southeast** dominates buyer volume (**65K customers**) led by **São Paulo (R$ 5.78M)**, **Rio de Janeiro (R$ 2.10M)**, and **Minas Gerais (R$ 1.83M)**[cite: 2]. However, **North** (**R$ 229.31**) and **Northeast** (**R$ 206.13**) customers have much higher CLV because distant buyers combine items into larger orders to offset shipping costs[cite: 2].
+* **Low Repeat Loyalty:** Across all 3 years, only **3.08%** of buyers returned for a second order (and annual repeat rate dipped from **2.84%** in 2017 to **2.19%** in 2018), proving Olist relies heavily on new customer acquisition rather than repeat retention[cite: 2].
+* **Top Categories & Credit Card Dominance:** The Top 10 categories attract **63.44%** of all buyers (**59,975** customers), led in reach by **Bed, Bath & Table (9.57%)** and in spend per buyer by **Health & Beauty (R$ 165.98)**[cite: 2]. Across all payment tiers, **Credit Card** dominates (**70.64%–75.38%**), followed by **Bank Slip / Boleto** (**21.36%–23.60%**)
 
 
 
