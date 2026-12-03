@@ -79,3 +79,51 @@ As seller-to-customer distance increases from Local to Remote, the share of late
 
 *Note: Distance tiers are grouped by `max_distance_km` as Local (0–250 km), Regional (251–750 km), Long distance (751–1500 km), and Remote (>1500 km).*
 
+
+
+**Questions:**
+Q6)Which geographic regions experience the largest changes in customer satisfaction across years and quarters and are these changes associated with delivery delays or freight costs?
+
+| customer_region | purchase_year | purchase_quarter | total_orders | avg_review_score | pq_avg_review_score | score_change_qoq | avg_order_freight | late_delivery_pct |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Central-West | 2017 | 1 | 263 | 4.03 | NULL | NULL | 25.92 | 2.41 |
+| Central-West | 2017 | 2 | 532 | 4.07 | 4.03 | 0.04 | 24.64 | 2.94 |
+| Central-West | 2017 | 3 | 704 | 4.20 | 4.07 | 0.13 | 26.15 | 2.47 |
+| Central-West | 2017 | 4 | 1066 | 4.06 | 4.20 | -0.14 | 25.56 | 7.49 |
+| Central-West | 2018 | 1 | 1300 | 3.85 | 4.06 | -0.21 | 25.14 | 13.49 |
+| Central-West | 2018 | 2 | 1130 | 4.22 | 3.85 | 0.37 | 28.52 | 3.86 |
+| Central-West | 2018 | 3 | 693 | 4.25 | 4.22 | 0.03 | 29.58 | 4.25 |
+| North | 2017 | 1 | 148 | 4.05 | NULL | NULL | 39.31 | 5.63 |
+| North | 2017 | 2 | 230 | 4.19 | 4.05 | 0.14 | 35.28 | 3.15 |
+| North | 2017 | 3 | 251 | 4.18 | 4.19 | -0.01 | 38.22 | 3.25 |
+| North | 2017 | 4 | 318 | 3.94 | 4.18 | -0.24 | 40.18 | 7.32 |
+| North | 2018 | 1 | 375 | 3.49 | 3.94 | -0.45 | 41.39 | 19.17 |
+| North | 2018 | 2 | 306 | 4.01 | 3.49 | 0.52 | 45.55 | 10.33 |
+| North | 2018 | 3 | 199 | 4.37 | 4.01 | 0.36 | 48.86 | 3.05 |
+| Northeast | 2016 | 4 | 34 | 4.28 | NULL | NULL | 39.31 | 0.00 |
+| Northeast | 2017 | 1 | 487 | 3.96 | 4.28 | -0.32 | 32.41 | 9.44 |
+| Northeast | 2017 | 2 | 944 | 3.97 | 3.96 | 0.01 | 32.73 | 6.68 |
+| Northeast | 2017 | 3 | 1341 | 4.03 | 3.97 | 0.06 | 33.60 | 9.48 |
+| Northeast | 2017 | 4 | 1707 | 3.83 | 4.03 | -0.20 | 34.58 | 14.48 |
+| Northeast | 2018 | 1 | 1945 | 3.64 | 3.83 | -0.19 | 36.39 | 21.17 |
+| Northeast | 2018 | 2 | 1724 | 3.95 | 3.64 | 0.31 | 37.90 | 13.48 |
+| Northeast | 2018 | 3 | 1093 | 4.21 | 3.95 | 0.26 | 40.99 | 4.50 |
+| South | 2016 | 4 | 54 | 3.61 | NULL | NULL | 24.91 | 0.00 |
+| South | 2017 | 1 | 802 | 4.12 | 3.61 | 0.51 | 22.37 | 4.41 |
+| South | 2017 | 2 | 1434 | 4.23 | 4.12 | 0.11 | 22.73 | 2.30 |
+| South | 2017 | 3 | 1881 | 4.29 | 4.23 | 0.06 | 22.62 | 3.03 |
+| South | 2017 | 4 | 2439 | 4.03 | 4.29 | -0.26 | 23.16 | 7.68 |
+| South | 2018 | 1 | 3056 | 3.93 | 4.03 | -0.10 | 23.25 | 12.49 |
+| South | 2018 | 2 | 2631 | 4.30 | 3.93 | 0.37 | 27.28 | 2.72 |
+| South | 2018 | 3 | 1631 | 4.35 | 4.30 | 0.05 | 28.60 | 2.19 |
+| Southeast | 2016 | 4 | 202 | 3.51 | NULL | NULL | 19.78 | 0.58 |
+| Southeast | 2017 | 1 | 3449 | 4.13 | 3.51 | 0.62 | 19.37 | 2.31 |
+| Southeast | 2017 | 2 | 6112 | 4.15 | 4.13 | 0.02 | 19.15 | 3.74 |
+| Southeast | 2017 | 3 | 8282 | 4.25 | 4.15 | 0.10 | 19.34 | 2.37 |
+| Southeast | 2017 | 4 | 12043 | 4.07 | 4.25 | -0.18 | 19.65 | 7.58 |
+| Southeast | 2018 | 1 | 14347 | 3.93 | 4.07 | -0.14 | 19.54 | 11.35 |
+| Southeast | 2018 | 2 | 13850 | 4.24 | 3.93 | 0.31 | 20.47 | 3.08 |
+| Southeast | 2018 | 3 | 8763 | 4.28 | 4.24 | 0.04 | 20.92 | 4.21 |
+
+**Key insights:** 
+
