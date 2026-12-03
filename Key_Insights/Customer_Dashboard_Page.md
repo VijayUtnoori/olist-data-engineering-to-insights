@@ -32,5 +32,6 @@
 
 
 
-<img width="1467" height="797" alt="image" src="https://github.com/user-attachments/assets/75baba9c-5cad-460e-88ff-0e42da271c67" />
+<img width="1917" height="952" alt="image" src="https://github.com/user-attachments/assets/f04f1527-a09d-4ab8-b5b1-6d0dd0d0cb73" />
+
 
