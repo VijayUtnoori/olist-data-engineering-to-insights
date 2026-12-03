@@ -1,6 +1,6 @@
 # Page 2: Customer Behavior, Geography & Retention
 
-**TL;DR:** Across 2016–2018, Olist grew to **94,540 unique customers** with an overall CLV of **R$ 164.57** and a **3.08% repeat purchase rate**. While the **Southeast** brings the highest customer volume (**65K buyers**, **64.46%** revenue share), **Northern** buyers spend **48% more per person** (**R$ 229.31** vs. **R$ 154.87**), and **Credit Cards** power over **70%** of payments across all order sizes[cite: 2].
+**TL;DR:** Across 2016–2018, Olist grew to **94,540 unique customers** with an overall CLV of **R$ 164.57** and a **3.08% repeat purchase rate**. While the **Southeast** brings the highest customer volume (**65K buyers**, **64.46%** revenue share), **Northern** buyers spend **48% more per person** (**R$ 229.31** vs. **R$ 154.87**), and **Credit Cards** power over **70%** of payments across all order sizes.
 
 ### Data Scope & Assumptions
 * **Unique Customers:** Counted via `customer_unique_id` (not order-level `customer_id`) to track repeat buyers accurately.
@@ -24,9 +24,9 @@
 
 ### Key Insights
 
-* **High Volume in Southeast vs. High Spend in North:** The **Southeast** dominates buyer volume (**65K customers**) led by **São Paulo (R$ 5.78M)**, **Rio de Janeiro (R$ 2.10M)**, and **Minas Gerais (R$ 1.83M)**[cite: 2]. However, **North** (**R$ 229.31**) and **Northeast** (**R$ 206.13**) customers have much higher CLV because distant buyers combine items into larger orders to offset shipping costs[cite: 2].
-* **Low Repeat Loyalty:** Across all 3 years, only **3.08%** of buyers returned for a second order (and annual repeat rate dipped from **2.84%** in 2017 to **2.19%** in 2018), proving Olist relies heavily on new customer acquisition rather than repeat retention[cite: 2].
-* **Top Categories & Credit Card Dominance:** The Top 10 categories attract **63.44%** of all buyers (**59,975** customers), led in reach by **Bed, Bath & Table (9.57%)** and in spend per buyer by **Health & Beauty (R$ 165.98)**[cite: 2]. Across all payment tiers, **Credit Card** dominates (**70.64%–75.38%**), followed by **Bank Slip / Boleto** (**21.36%–23.60%**)
+* **High Volume in Southeast vs. High Spend in North:** The **Southeast** dominates buyer volume (**65K customers**) led by **São Paulo (R$ 5.78M)**, **Rio de Janeiro (R$ 2.10M)**, and **Minas Gerais (R$ 1.83M)**. However, **North** (**R$ 229.31**) and **Northeast** (**R$ 206.13**) customers have much higher CLV because distant buyers combine items into larger orders to offset shipping costs.
+* **Low Repeat Loyalty:** Across all 3 years, only **3.08%** of buyers returned for a second order (and annual repeat rate dipped from **2.84%** in 2017 to **2.19%** in 2018), proving Olist relies heavily on new customer acquisition rather than repeat retention.
+* **Top Categories & Credit Card Dominance:** The Top 10 categories attract **63.44%** of all buyers (**59,975** customers), led in reach by **Bed, Bath & Table (9.57%)** and in spend per buyer by **Health & Beauty (R$ 165.98)**. Across all payment tiers, **Credit Card** dominates (**70.64%–75.38%**), followed by **Bank Slip / Boleto** (**21.36%–23.60%**)
 
 
 
