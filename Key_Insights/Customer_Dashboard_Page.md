@@ -1,4 +1,4 @@
-# Page 2: Customer Behavior, Geography & Retention
+# Page 2: OList Marketpalce Customer Analysis
 
 **TL;DR:** Across 2016–2018, Olist grew to **94,540 unique customers** with an overall CLV of **R$ 164.57** and a **3.08% repeat purchase rate**. While the **Southeast** brings the highest customer volume (**65K buyers**, **64.46%** revenue share), **Northern** buyers spend **48% more per person** (**R$ 229.31** vs. **R$ 154.87**), and **Credit Cards** power over **70%** of payments across all order sizes.
 
