@@ -30,3 +30,10 @@
   * **2017** shows steady month-over-month expansion from January to October, culminating in a **November Black Friday spike (R$ 1.16M)** before cooling across December 2017 and January–February 2018.
   * **2018** rebounds sharply between March and May (peaking at **R$ 1.72M** in May) and surpasses full-year 2017 revenue (**R$ 8.47M** vs. **R$ 7.04M**) despite the dataset truncating in September 2018.
 * **Category Mix Shifts Across Maturity Stages:** Top 10 categories consistently generate **~62%–63%** of marketplace revenue (**63.02%** in 2017; **62.30%** overall), while niche categories like *Arts & Craftsmanship*, *Security & Services*, and *Diapers & Hygiene* remain at the bottom. **Health & Beauty** rebounded strongly from **7.79%** share in 2017 to **10.26%** in 2018 (becoming the #1 revenue driver overall at **R$ 1.42M**), whereas **Bed, Bath & Table** (`8.30% → 7.53%`) and **Sports & Leisure** (`7.44% → 7.22%`) saw slight share dilution as catalog breadth expanded.
+
+
+
+
+
+<img width="1917" height="977" alt="image" src="https://github.com/user-attachments/assets/e3397bf0-3e02-4056-943f-68b875c3ba6f" />
+
