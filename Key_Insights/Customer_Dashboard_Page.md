@@ -32,3 +32,10 @@
   * **North & Northeast = High-Ticket Underserved Markets:** Despite having ~1K buyers per year in 2017–2018, **North** customers (led by states like *Pará* and *Roraima* in 2016) posted a CLV of **R$ 221.18** (2017) and **R$ 233.56** (2018)—alongside **R$ 209.20** in the **Northeast** (2018). Customers outside the Southeast buy less frequently due to higher shipping friction, so they consolidate purchases into higher-value electronics, telephony, and home items.
 * **Chronic Low Retention & 2018 Repeat Rate Dip:** Olist operates primarily as a transactional acquisition engine rather than a retention-led marketplace. After climbing from **0.96%** (2016) to **2.84%** (2017), the repeat purchase rate dipped to **2.19%** in 2018—signaling that rapid top-of-funnel customer acquisition outpaced post-purchase loyalty.
 * **Credit Cards Unlock High-Ticket Conversions:** Payment behavior is heavily bifurcated by order size. While **Low-Value (`< R$ 500`)** and **Medium-Value (`R$ 500–999`)** transactions rely on a mix of **Credit Card** (72.9% in low-tier) and **Boleto / Bank Slip** (21.9% in low-tier; 40% in mid-tier), **High-Value (`≥ R$ 1,000`)** purchases are **100% Credit Card-driven**—reflecting Brazilian consumers' reliance on credit card installment plans (*parcelamento*) for big-ticket orders.
+
+
+
+
+
+<img width="1467" height="797" alt="image" src="https://github.com/user-attachments/assets/75baba9c-5cad-460e-88ff-0e42da271c67" />
+
