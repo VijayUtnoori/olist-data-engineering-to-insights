@@ -32,6 +32,66 @@ Low freight value drives the highest order volume and excellent reviews when del
 
 --Q3)-How does customer satisfaction vary across geographic regions, and how do delivery performance and freight cost contribute to these regional differences?
 
+| customer_region | score_status | freight_value_status | On time | Early | Delay | Total_reviews |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: |
+| Southeast | Average_score | High freight_value | 0 | 12 | 0 | 12 |
+| Southeast | Average_score | Low freight_value | 309 | 16590 | 953 | 17852 |
+| Southeast | Average_score | Medium freight_value | 1 | 92 | 9 | 102 |
+| Southeast | Average_score | Unknown freight_value | 0 | 0 | 19 | 19 |
+| Southeast | Excellent_score | High freight_value | 0 | 10 | 2 | 12 |
+| Southeast | Excellent_score | Low freight_value | 447 | 37919 | 771 | 39137 |
+| Southeast | Excellent_score | Medium freight_value | 3 | 195 | 6 | 204 |
+| Southeast | Excellent_score | Unknown freight_value | 0 | 0 | 20 | 20 |
+| Southeast | Low_score | High freight_value | 0 | 23 | 4 | 27 |
+| Southeast | Low_score | Low freight_value | 113 | 5397 | 3291 | 8801 |
+| Southeast | Low_score | Medium freight_value | 0 | 70 | 33 | 103 |
+| Southeast | Low_score | Unknown freight_value | 0 | 0 | 61 | 61 |
+| South | Average_score | High freight_value | 0 | 9 | 0 | 9 |
+| South | Average_score | Low freight_value | 63 | 3595 | 203 | 3861 |
+| South | Average_score | Medium freight_value | 0 | 24 | 3 | 27 |
+| South | Average_score | Unknown freight_value | 0 | 0 | 4 | 4 |
+| South | Excellent_score | High freight_value | 0 | 10 | 0 | 10 |
+| South | Excellent_score | Low freight_value | 81 | 7832 | 154 | 8067 |
+| South | Excellent_score | Medium freight_value | 0 | 70 | 2 | 72 |
+| South | Excellent_score | Unknown freight_value | 0 | 0 | 4 | 4 |
+| South | Low_score | High freight_value | 0 | 3 | 2 | 5 |
+| South | Low_score | Low freight_value | 12 | 1074 | 618 | 1704 |
+| South | Low_score | Medium freight_value | 1 | 34 | 9 | 44 |
+| South | Low_score | Unknown freight_value | 0 | 0 | 13 | 13 |
+| Northeast | Average_score | High freight_value | 0 | 12 | 1 | 13 |
+| Northeast | Average_score | Low freight_value | 61 | 2352 | 253 | 2666 |
+| Northeast | Average_score | Medium freight_value | 1 | 56 | 9 | 66 |
+| Northeast | Average_score | Unknown freight_value | 0 | 0 | 1 | 1 |
+| Northeast | Excellent_score | High freight_value | 0 | 23 | 1 | 24 |
+| Northeast | Excellent_score | Low freight_value | 56 | 4361 | 184 | 4601 |
+| Northeast | Excellent_score | Medium freight_value | 4 | 94 | 8 | 106 |
+| Northeast | Low_score | High freight_value | 0 | 9 | 3 | 12 |
+| Northeast | Low_score | Low freight_value | 17 | 697 | 897 | 1611 |
+| Northeast | Low_score | Medium freight_value | 2 | 38 | 22 | 62 |
+| Northeast | Low_score | Unknown freight_value | 0 | 0 | 4 | 4 |
+| North | Average_score | High freight_value | 0 | 1 | 0 | 1 |
+| North | Average_score | Low freight_value | 7 | 485 | 33 | 525 |
+| North | Average_score | Medium freight_value | 0 | 16 | 2 | 18 |
+| North | Average_score | Unknown freight_value | 0 | 0 | 1 | 1 |
+| North | Excellent_score | High freight_value | 0 | 4 | 1 | 5 |
+| North | Excellent_score | Low freight_value | 13 | 885 | 18 | 916 |
+| North | Excellent_score | Medium freight_value | 0 | 33 | 1 | 34 |
+| North | Excellent_score | Unknown freight_value | 0 | 0 | 1 | 1 |
+| North | Low_score | High freight_value | 0 | 5 | 0 | 5 |
+| North | Low_score | Low freight_value | 2 | 150 | 126 | 278 |
+| North | Low_score | Medium freight_value | 0 | 11 | 6 | 17 |
+| North | Low_score | Unknown freight_value | 0 | 0 | 3 | 3 |
+| Central-West | Average_score | High freight_value | 0 | 7 | 0 | 7 |
+| Central-West | Average_score | Low freight_value | 33 | 1487 | 102 | 1622 |
+| Central-West | Average_score | Medium freight_value | 1 | 17 | 2 | 20 |
+| Central-West | Excellent_score | High freight_value | 0 | 4 | 0 | 4 |
+| Central-West | Excellent_score | Low freight_value | 39 | 3063 | 62 | 3164 |
+| Central-West | Excellent_score | Medium freight_value | 0 | 33 | 0 | 33 |
+| Central-West | Excellent_score | Unknown freight_value | 0 | 0 | 1 | 1 |
+| Central-West | Low_score | High freight_value | 0 | 5 | 2 | 7 |
+| Central-West | Low_score | Low freight_value | 9 | 475 | 296 | 780 |
+| Central-West | Low_score | Medium freight_value | 0 | 12 | 7 | 19 |
+| Central-West | Low_score | Unknown freight_value | 0 | 0 | 4 | 4 |
 
 
 
