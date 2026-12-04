@@ -13,7 +13,7 @@ Olist grew fast to **R$ 15.56M** in revenue and delivered **97.0%** of its **98K
 
 **1. Is Olist keeping its customers or just finding new ones?**
 * **What the data says:** Almost all growth comes from first-time buyers, not loyal customers.
-* **Proof:** Revenue grew from **R$ 7.04M (2017)** to **R$ 8.47M (2018)** *(Page 1: Executive Summary)*, but the repeat purchase rate actually fell from **2.84% to 2.19%**, keeping CLV stuck at **R$ 164.57** *(Page 2: Customer Analysis)*.
+* **Proof:** Revenue grew from **R$ 7.04M (2017)** to **R$ 8.47M (2018)** *(Page 1:Summary)*, but the repeat purchase rate actually fell from **2.84% to 2.19%**, keeping CLV stuck at **R$ 164.57** *(Page 2: Customer Analysis)*.
 
 **2. Which region brings the most orders vs. which region spends more per person?**
 * **What the data says:** The Southeast brings the crowd, while distant North/Northeast buyers spend up to 48% more per person by bundling items to save on shipping.
@@ -29,27 +29,27 @@ Olist grew fast to **R$ 15.56M** in revenue and delivered **97.0%** of its **98K
 
 **5. Does arriving "on time" make customers happy, or do they expect "early" delivery?**
 * **What the data says:** Just meeting the deadline is not enough—arriving early is what earns 5-star reviews.
-* **Proof:** Out of **56,415** 5-star reviews, **54,536 (96.7%)** arrived **Early** and only **643** arrived On Time. Meanwhile, **5,401** delayed orders got 1–2 stars *(SQL Query Q1)*, and angry buyers left reviews faster (**1.61 days** vs. **2.57 days** normal) *(Page 3)*.
+* **Proof:** Out of **56,415** 5-star reviews, **54,536 (96.7%)** arrived **Early** and only **643** arrived On Time. Meanwhile, **5,401** delayed orders got 1–2 stars *(SQL Problem-Query Q1)*, and angry buyers left reviews faster (**1.61 days** vs. **2.57 days** normal) *(Page 3)*.
 
 **6. Do high shipping charges cause 1-star reviews on their own?**
 * **What the data says:** No. Customers accept high shipping fees if the order arrives fast, but get angry when an expensive shipment arrives late.
-* **Proof:** Orders with **Above-Average Freight** still got **14,240** 5-star reviews (vs. **3,308** low scores) when delivered on time/early. When those same expensive orders were **Delayed**, low scores jumped to **1,764** vs. only **375** 5-star reviews *(SQL Query Q4 & Q2)*.
+* **Proof:** Orders with **Above-Average Freight** still got **14,240** 5-star reviews (vs. **3,308** low scores) when delivered on time/early. When those same expensive orders were **Delayed**, low scores jumped to **1,764** vs. only **375** 5-star reviews *(SQL Problem-Query Q4 & Q2)*.
 
 **7. How does distance hurt remote customers?**
 * **What the data says:** Long-distance shipping makes Olist's highest-spending buyers wait 3× longer and pay nearly half their order value in freight.
-* **Proof:** Moving from **Local (0–250 km)** to **Remote (>1,500 km)** increases transit time from **7.5 to 20.5 days**, pushes freight to **R$ 37–R$ 52 (45%+ freight ratio)**, and drops average ratings from **4.24 to 3.93** *(Page 3: Distance Tiers & SQL Query Q5)*.
+* **Proof:** Moving from **Local (0–250 km)** to **Remote (>1,500 km)** increases transit time from **7.5 to 20.5 days**, pushes freight to **R$ 37–R$ 52 (45%+ freight ratio)**, and drops average ratings from **4.24 to 3.93** *(Page 3: Distance Tiers & SQL Problem-Query Q5)*.
 
 **8. Which region gets the worst delivery and review experience?**
 * **What the data says:** Buyers outside the Southeast/South face much higher delay rates and lower satisfaction.
-* **Proof:** In the **Southeast**, **59.8%** of reviews are 5-star (**39,373 / 65,863**) and only **13.7%** are low scores. In the **Northeast**, 5-star reviews drop to **51.5%** (**4,731 / 9,192**) and low scores rise to **18.4%** *(SQL Query Q3)*.
+* **Proof:** In the **Southeast**, **59.8%** of reviews are 5-star (**39,373 / 65,863**) and only **13.7%** are low scores. In the **Northeast**, 5-star reviews drop to **51.5%** (**4,731 / 9,192**) and low scores rise to **18.4%** *(SQL Problem-Query Q3)*.
 
 **9. When did Olist's delivery system struggle the most?**
 * **What the data says:** After the Nov 2017 Black Friday rush, delivery networks got overloaded in Q1 2018, causing ratings to crash across Brazil.
-* **Proof:** Following the **Nov 2017 spike (R$ 1.16M)** *(Page 1)*, **Q1 2018** late deliveries hit **19.17%** in the North (rating dropped `-0.45` to **3.49**) and **21.17%** in the Northeast (rating fell to **3.64**) *(SQL Query Q6)*.
+* **Proof:** Following the **Nov 2017 spike (R$ 1.16M)** *(Page 1)*, **Q1 2018** late deliveries hit **19.17%** in the North (rating dropped `-0.45` to **3.49**) and **21.17%** in the Northeast (rating fell to **3.64**) *(SQL Problem-Query Q6)*.
 
 **10. Did higher shipping prices in mid-2018 stop ratings from recovering?**
 * **What the data says:** No. Once Olist fixed the delivery delays in Q2–Q3 2018, ratings bounced right back even though shipping fees went up.
-* **Proof:** From **Q1 to Q3 2018**, North freight rose from **R$ 41.39 to R$ 48.86**, but cutting delays from **19.17% to 3.05%** pushed the North's average rating up from **3.49 to 4.37** *(SQL Query Q6)*.
+* **Proof:** From **Q1 to Q3 2018**, North freight rose from **R$ 41.39 to R$ 48.86**, but cutting delays from **19.17% to 3.05%** pushed the North's average rating up from **3.49 to 4.37** *(SQL Problem-Query Q6)*.
 
 ---
 
