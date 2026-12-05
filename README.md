@@ -40,15 +40,24 @@ because fact_orders has a strict 1-row-per-order grain (order_id is unique), it 
 The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashboards/reports/`) tell a connected 3-page story—moving from high-level revenue down to customer behavior and root-cause logistics:
 
 ### Page 1: Executive Summary
-> 📸 *Insert screenshot: `![Executive Summary](docs/page1_summary.png)`*
+
+<img width="1917" height="960" alt="image" src="https://github.com/user-attachments/assets/848972c8-811d-40b8-bc03-87e92d9b2b26" />
+
+
 * **Key Takeaway:** Revenue reached **R$ 15.56M** (**R$ 3.89M** est. profit at 25% margin) across **98K orders**. The **Southeast** drives **64.4% (R$ 10.03M)** of sales, and **Health & Beauty** became the #1 category in 2018 (**10.26%** share).
 
 ### Page 2: Customer Analysis
-> 📸 *Insert screenshot: `![Customer Analysis](docs/page2_customers.png)`*
+
+<img width="1907" height="957" alt="image" src="https://github.com/user-attachments/assets/37e19d60-cc61-4c88-a909-c2e54794113b" />
+
+
 * **Key Takeaway:** Out of **96K total unique customers** (**95K / 94,540** placing valid recognized orders), overall CLV is **R$ 164.57** and repeat rate dropped from **2.84% (2017)** to **2.19% (2018)**. While the Southeast brings volume (**65K buyers**), **North (R$ 229.31)** and **Northeast (R$ 206.13)** buyers spend up to **48% more per person** by bundling items.
 
 ### Page 3: Reviews, Delivery Speed & Freight Impact
-> 📸 *Insert screenshot: `![Reviews and Delivery](docs/page3_reviews.png)`*
+
+<img width="1917" height="966" alt="image" src="https://github.com/user-attachments/assets/77ec83f3-ec64-40a7-9a1c-9d39c1934da2" />
+
+
 * **Key Takeaway:** Overall CSAT is **77.73%** (**56K** 5-star reviews), but **Late Delivery Impact** on bad reviews spiked from **23.03% (2017)** to **31.19% (2018)**. Remote routes (>1,500 km) take **3× longer** (**20.5 vs. 7.5 days**) and carry a **45%+ freight ratio**.
 
 ---
