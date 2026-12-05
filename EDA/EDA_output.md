@@ -11,7 +11,7 @@
 | Measure_name | Measure_value |
 | :--- | :--- |
 | Avg payment value | 160.59 |
-| Total Customer Records | 99441.00 |
+| Total Customer Records -customer_id order_level | 99441.00 |
 | Total Unique Customers | 96096.00 |
 | Total reviews count | 96801.00 |
 | Distinct customers orders | 97796.00 |
