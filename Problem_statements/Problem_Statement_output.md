@@ -93,12 +93,16 @@ Low freight value drives the highest order volume and excellent reviews when del
 | Central-West | Low_score | Medium freight_value | 0 | 12 | 7 | 19 |
 | Central-West | Low_score | Unknown freight_value | 0 | 0 | 4 | 4 |
 
-
+  Note : freight_cost IS NULL THEN 'Unknown freight_value'
+         if freight_cost <= 100 THEN 'Low freight_value'
+          if freight_cost <= 200 THEN 'Medium freight_value'
+          otherwise 'High freight_value'
+          
+  **Key insights:** Early deliveries with low freight drive 5-star reviews everywhere (37,919 in Southeast), while delays trigger 1–2 star backlash—hitting the Northeast hardest, where late orders cause more bad reviews (897) than early ones (697).
 
 **Questions:**
 Q4) How does customer satisfaction change when customers experience both above-average freight costs and delivery delays?
 
-**Output:**
 | Freight_Cost_Status | delivery_status | score_status | Total_Orders |
 | :--- | :--- | :--- | :--- |
 | Above Avg | Delay | Average_score | 502 |
