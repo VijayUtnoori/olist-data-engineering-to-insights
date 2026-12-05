@@ -10,9 +10,11 @@
 
 Between 2016 and 2018, Olist scaled rapidly from **R$ 50.77K** to **R$ 15.56M** in recognized revenue with a **97.0%** order fulfillment rate. On the surface, the marketplace looks strong. However, connecting financial performance with customer behavior and delivery data reveals a major growth trap: out of **96K total unique registered customers** (**95K / 94,540** who placed valid recognized orders), **96.92% never place a second order** (repeat purchase rate is just **3.08%**).
 
-**Core Business Question1:** *How can Olist stop losing first-time buyers and turn one-time transactions into repeat revenue across Brazil's diverse regions?*
-**Core Business Question1:**
----
+**Core Business Question1:**  
+How are delivery delays, freight costs relative to order value, and seller-to-customer distance associated with customer review scores across product categories and Brazilian states in the Olist marketplace?
+
+**Core Business Question2:** 
+*How can Olist stop losing first-time buyers and turn one-time transactions into repeat revenue across Brazil's diverse regions?*
 
 ## 2. Data Engineering & Warehouse Architecture
 
