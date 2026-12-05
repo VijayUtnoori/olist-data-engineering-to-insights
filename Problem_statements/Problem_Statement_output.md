@@ -189,5 +189,5 @@ Q6)Which geographic regions experience the largest changes in customer satisfact
 | Southeast | 2018 | 2 | 13850 | 4.24 | 3.93 | 0.31 | 20.47 | 3.08 |
 | Southeast | 2018 | 3 | 8763 | 4.28 | 4.24 | 0.04 | 20.92 | 4.21 |
 
-**Key insights:** 
+**Key insights:**  Ratings crashed across all regions in Q1 2018 when late deliveries spiked—hitting the North (3.49 score at 19.17% late) and Northeast (3.64 score at 21.17% late) hardest—before rebounding sharply in Q2–Q3 once delays dropped, even as shipping fees increased.
 
