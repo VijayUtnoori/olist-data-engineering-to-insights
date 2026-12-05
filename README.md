@@ -27,13 +27,11 @@ To prepare the raw Brazilian E-Commerce dataset (9 relational CSV tables) for an
 
 Note: Data Model Architecture
 
-Schema Type: Galaxy Schema (Fact Constellation) — 4 Fact Tables + 4 Dimension Tables
-Relationship Pattern: Single-directional 1:* (One-to-Many) using surrogate keys (_key)
+* **Schema Type:** Galaxy Schema (Fact Constellation) — **4 Fact Tables** + **4 Dimension Tables**
+* **Relationship Pattern:** Single-directional `1:*` (One-to-Many) using surrogate keys (`_key`)
 
-Why gold fact_orders connects to other Fact tables:
-
-because fact_orders has a strict 1-row-per-order grain (order_id is unique), it acts structurally like a dimension on the 1 side of 1:* relationships. However, since it stores transactional timestamps and numeric delivery metrics (approval_delay_hours, delivery_variance_days), it is modeled as a Fact table.
----
+> **Why `gold fact_orders` connects to other Fact tables:**  
+> Because `fact_orders` has a strict **1-row-per-order** grain (`order_id`/`order_key` is unique), it acts structurally like a dimension on the **`1`** side of `1:*` relationships. However, since it stores transactional timestamps and numeric delivery metrics (`approval_delay_hours`, `delivery_variance_days`), it is modeled as a **Fact table**.
 
 ## 3. Interactive Power BI Dashboard Overview
 
