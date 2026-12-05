@@ -41,14 +41,16 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 
 ### Page 1: Executive Summary
 
-<img width="1917" height="960" alt="image" src="https://github.com/user-attachments/assets/848972c8-811d-40b8-bc03-87e92d9b2b26" />
+<img width="1866" height="1012" alt="image" src="https://github.com/user-attachments/assets/02c4ac6c-b4cf-4022-8f1f-717bebc06086" />
+
 
 
 * **Key Takeaway:** Revenue reached **R$ 15.56M** (**R$ 3.89M** est. profit at 25% margin) across **98K orders**. The **Southeast** drives **64.4% (R$ 10.03M)** of sales, and **Health & Beauty** became the #1 category in 2018 (**10.26%** share).
 
 ### Page 2: Customer Analysis
 
-<img width="1907" height="957" alt="image" src="https://github.com/user-attachments/assets/37e19d60-cc61-4c88-a909-c2e54794113b" />
+<img width="1917" height="957" alt="image" src="https://github.com/user-attachments/assets/2e87744a-86bf-4cbb-bbed-9f077ec6b92d" />
+
 
 
 * **Key Takeaway:** Out of **96K total unique customers** (**95K / 94,540** placing valid recognized orders), overall CLV is **R$ 164.57** and repeat rate dropped from **2.84% (2017)** to **2.19% (2018)**. While the Southeast brings volume (**65K buyers**), **North (R$ 229.31)** and **Northeast (R$ 206.13)** buyers spend up to **48% more per person** by bundling items.
