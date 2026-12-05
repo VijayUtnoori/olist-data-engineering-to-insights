@@ -23,8 +23,9 @@ To prepare the raw Brazilian E-Commerce dataset (9 relational CSV tables) for an
 * **Gold Layer (`SQL_scripts/`):** Built an analytics-ready Star/Galaxy schema featuring custom business metrics—including **Haversine seller-to-customer distance (km)**, **Freight Cost Ratios**, **Delivery SLA Status (Early / On-Time / Delay)**, and **Customer Lifetime Value (CLV)**.
 * **Quality Assurance (`tests/`):** Added SQL validation scripts to verify row counts, primary key uniqueness, and revenue reconciliation between SQL and Power BI.
 
-> 📸 *Tip: Add your Data Model / ERD image here (`![Data Model](docs/your_erd_image.png)`)*
+<img width="882" height="797" alt="image" src="https://github.com/user-attachments/assets/bdaebc40-d183-4fca-8f70-12b70b900f9a" />
 
+Note: 
 ---
 
 ## 3. Interactive Power BI Dashboard Overview
