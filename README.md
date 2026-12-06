@@ -94,7 +94,7 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 
 ## 6. Repository Structure
 
-```text
+
 ├── Dashboards/
 │   ├── power_bi(.pbix)/         # Interactive Power BI Desktop (.pbix) source file
 │   ├── reports/                 # Exported PDF / static analytical reports
@@ -109,3 +109,24 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 ├── docs/                        # Architecture diagrams, ERD schema, and dashboard screenshots
 ├── tests/                       # Data quality & reconciliation validation scripts
 └── README.md                    # Project documentation and executive case study
+
+
+## 7. Tools & Technologies
+
+* **Microsoft Excel:** Data inspection, initial cleaning, validation checks, and summary verification.
+* **SQL:** Complex joins, CTEs, window functions (`LAG`), KPI aggregations, and problem-statement querying across sales, campaign, and inventory tables.
+* **Power BI:** Star-schema data modeling, custom DAX measures (`TREATAS` promotion bridge, YoY share shift, repeat purchase rate, efficiency score), and interactive two-page dashboard design.
+* **AI Tools:** Used as a workflow collaborator to structure documentation, refine business storytelling, and validate analytical framing.
+
+---
+
+## 8. Contact & Feedback
+
+**Vijay Utnoori**  
+Aspiring Data Analyst | Excel - SQL - Power BI -Python -ML
+* **Location:** Hyderabad, Telangana, India  
+* **LinkedIn:** [https://www.linkedin.com/in/vijay-utnoori/]  
+* **GitHub:** [https://github.com/VijayUtnoori/customer-acquisition-marketing-attribution-analytics]  
+* **Email:** [vijayutnoori2007@gmail.com]  
+
+> **Feedback Welcome:** I am always looking to improve my data modeling, SQL optimization, and dashboard storytelling. If you spot any area where this analysis or dashboard design could be stronger, please feel free to open an issue or reach out directly!
