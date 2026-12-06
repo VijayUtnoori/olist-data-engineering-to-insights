@@ -94,22 +94,20 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 
 ## 6. Repository Structure
 
-
-├── Dashboards/
-│   ├── power_bi(.pbix)/         # Interactive Power BI Desktop (.pbix) source file
-│   ├── reports/                 # Exported PDF / static analytical reports
-│   ├── dax.md                   # Complete documentation of custom DAX measures
-│   └── olist_data_modeling.md   # Star/Galaxy schema & data modeling documentation
-├── Data_analysis_SQL/           # Business diagnostic SQL queries with outputs in Markdown
-├── EDA/                         # Exploratory Data Analysis SQL scripts with outputs
-├── Key_Insights/                # Individual page insights & combined case study synthesis
-├── Problem_statements/          # Core problem statement, 6 business questions & outputs
-├── SQL_scripts/                 # T-SQL Medallion Architecture scripts (Bronze, Silver, Gold)
-├── dataset/                     # Raw Olist Brazilian E-Commerce CSV files
-├── docs/                        # Architecture diagrams, ERD schema, and dashboard screenshots
-├── tests/                       # Data quality & reconciliation validation scripts
-└── README.md                    # Project documentation and executive case study
-
+* **`Dashboards/`**
+  * **`power_bi(.pbix)/`** — Interactive Power BI Desktop (`.pbix`) source file
+  * **`reports/`** — Exported PDF / static analytical reports
+  * **`dax.md`** — Complete documentation of custom DAX measures
+  * **`olist_data_modeling.md`** — Star/Galaxy schema & data modeling documentation
+* **`Data_analysis_SQL/`** — Business diagnostic SQL queries with outputs in Markdown
+* **`EDA/`** — Exploratory Data Analysis SQL scripts with outputs
+* **`Key_Insights/`** — Individual page insights & combined case study synthesis
+* **`Problem_statements/`** — Core problem statement, 6 business questions & outputs
+* **`SQL_scripts/`** — T-SQL Medallion Architecture scripts (Bronze, Silver, Gold)
+* **`dataset/`** — Raw Olist Brazilian E-Commerce CSV files
+* **`docs/`** — Architecture diagrams, ERD schema, and dashboard screenshots
+* **`tests/`** — Data quality & reconciliation validation scripts
+* **`README.md`** — Project documentation and executive case study
 
 ## 7. Tools & Technologies
 
