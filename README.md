@@ -124,7 +124,7 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 Aspiring Data Analyst | Excel - SQL - Power BI -Python -ML
 * **Location:** Hyderabad, Telangana, India  
 * **LinkedIn:** [https://www.linkedin.com/in/vijay-utnoori/]  
-* **GitHub:** [https://github.com/VijayUtnoori/customer-acquisition-marketing-attribution-analytics]  
+* **GitHub:** [https://github.com/VijayUtnoori/]  
 * **Email:** [vijayutnoori2007@gmail.com]  
 
 > **Feedback Welcome:** I am always looking to improve my data modeling, SQL optimization, and dashboard storytelling. If you spot any area where this analysis or dashboard design could be stronger, please feel free to open an issue or reach out directly!
