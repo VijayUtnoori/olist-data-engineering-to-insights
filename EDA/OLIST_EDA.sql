@@ -94,6 +94,11 @@ UNION ALL
 SELECT 'Total Unique Customers' AS Measure_name ,COUNT(DISTINCT(customer_unique_id)) AS measure_name 
 FROM gold.dim_customers
 UNION ALL
+SELECT COUNT(DISTINCT c.customer_unique_id) AS Ordering_Customers
+FROM gold.fact_orders f
+INNER JOIN gold.dim_customers c 
+ON f.customer_key = c.customer_key;
+UNION ALL
 SELECT 'Total reviews count' AS Measure_name, COUNT(review_id) AS Measure_value  FROM gold.fact_reviews
 UNION ALL
 SELECT 'Distinct customers orders'AS Measure_name,COUNT(DISTINCT(customer_id)) AS Measure_value FROM gold.fact_orders
