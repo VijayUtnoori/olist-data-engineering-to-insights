@@ -41,7 +41,8 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 
 ### Page 1: Executive Summary
 
-<img width="1866" height="1012" alt="image" src="https://github.com/user-attachments/assets/02c4ac6c-b4cf-4022-8f1f-717bebc06086" />
+<img width="1645" height="955" alt="image" src="https://github.com/user-attachments/assets/ba929f93-0572-412a-bd93-34c3841baa0b" />
+
 
 
 
@@ -49,7 +50,8 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 
 ### Page 2: Customer Analysis
 
-<img width="1917" height="957" alt="image" src="https://github.com/user-attachments/assets/2e87744a-86bf-4cbb-bbed-9f077ec6b92d" />
+<img width="1660" height="950" alt="image" src="https://github.com/user-attachments/assets/bb87ce68-2cf7-41d3-817c-eb8e512443b3" />
+
 
 
 
@@ -57,7 +59,7 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 
 ### Page 3: Reviews, Delivery Speed & Freight Impact
 
-<img width="1917" height="966" alt="image" src="https://github.com/user-attachments/assets/77ec83f3-ec64-40a7-9a1c-9d39c1934da2" />
+<img width="1642" height="952" alt="image" src="https://github.com/user-attachments/assets/f4109ab8-85f5-4070-ba43-7209c2069cf0" />
 
 
 * **Key Takeaway:** Overall CSAT is **77.73%** (**56K** 5-star reviews), but **Late Delivery Impact** on bad reviews spiked from **23.03% (2017)** to **31.19% (2018)**. Remote routes (>1,500 km) take **3× longer** (**20.5 vs. 7.5 days**) and carry a **45%+ freight ratio**.
