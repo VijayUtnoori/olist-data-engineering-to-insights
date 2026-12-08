@@ -111,20 +111,23 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 
 ## 7. Tools & Technologies
 
-* **Microsoft Excel:** Data inspection, initial cleaning, validation checks, and summary verification.
-* **SQL:** Complex joins, CTEs, window functions (`LAG`), KPI aggregations, and problem-statement querying across sales, campaign, and inventory tables.
-* **Power BI:** Star-schema data modeling, custom DAX measures (`TREATAS` promotion bridge, YoY share shift, repeat purchase rate, efficiency score), and interactive two-page dashboard design.
-* **AI Tools:** Used as a workflow collaborator to structure documentation, refine business storytelling, and validate analytical framing.
+- **SQL Server (T-SQL):** End-to-end Medallion Architecture (`Bronze`, `Silver`, `Gold`), data type validation, geolocation deduplication, Haversine distance calculations (`km`), CTEs, window functions, and SQL-to-Power BI reconciliation scripts.
+- **Power BI Desktop & DAX:** Galaxy Schema data modeling (4 Fact and 4 Dimension tables with `1:*` single-directional relationships), Power Query (`M`), custom DAX measures (CSAT %, Late Delivery Impact, CLV, Repeat Purchase Rate), and interactive 3-page report design.
+- **dbdiagram.io:** Entity-Relationship Diagram (ERD) design and Galaxy Schema architecture documentation.
+- **Microsoft Excel:** Initial CSV data exploration, schema inspection, and summary metric cross-verification.
+- **AI Tools:** Used as a workflow collaborator to structure Markdown documentation, refine business storytelling, and validate analytical framing.
 
 ---
 
 ## 8. Contact & Feedback
 
 **Vijay Utnoori**  
-Aspiring Data Analyst | Excel - SQL - Power BI -Python -ML
-* **Location:** Hyderabad, Telangana, India  
-* **LinkedIn:** [https://www.linkedin.com/in/vijay-utnoori/]  
-* **GitHub:** [https://github.com/VijayUtnoori/]  
-* **Email:** [vijayutnoori2007@gmail.com]  
+Aspiring Data Analyst | Excel • SQL • Power BI • Python • ML  
+- **Location:** Hyderabad, Telangana, India  
+- **LinkedIn:** https://www.linkedin.com/in/vijay-utnoori/  
+- **GitHub:** https://github.com/VijayUtnoori/  
+- **Email:** vijayutnoori2007@gmail.com  
 
 > **Feedback Welcome:** I am always looking to improve my data modeling, SQL optimization, and dashboard storytelling. If you spot any area where this analysis or dashboard design could be stronger, please feel free to open an issue or reach out directly!
+
+
