@@ -64,6 +64,8 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 
 * **Key Takeaway:** Overall CSAT is **77.73%** (**56K** 5-star reviews), but **Late Delivery Impact** on bad reviews spiked from **23.03% (2017)** to **31.19% (2018)**. Remote routes (>1,500 km) take **3× longer** (**20.5 vs. 7.5 days**) and carry a **45%+ freight ratio**.
 
+* > **Currency & Data Integrity Note:** All monetary metrics across the SQL Server data warehouse and Power BI dashboard are standardized in **Brazilian Real (`R$` / BRL)** to preserve source-level accuracy without artificial currency conversion. End-to-end reconciliation was enforced from the Bronze/Silver/Gold layers through to DAX measures so every KPI card, axis, and table matches the underlying transactional records.
+
 ---
 
 ## 4. 10 Critical Business Questions & Data Proof
