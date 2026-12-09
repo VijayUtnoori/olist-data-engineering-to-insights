@@ -41,7 +41,8 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 
 ### Page 1: Executive Summary
 
-<img width="1645" height="955" alt="image" src="https://github.com/user-attachments/assets/ba929f93-0572-412a-bd93-34c3841baa0b" />
+<img width="1642" height="961" alt="image" src="https://github.com/user-attachments/assets/af78f49d-f61f-48e6-8731-73df325e6428" />
+
 
 
 
@@ -50,7 +51,8 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 
 ### Page 2: Customer Analysis
 
-<img width="1660" height="950" alt="image" src="https://github.com/user-attachments/assets/bb87ce68-2cf7-41d3-817c-eb8e512443b3" />
+<img width="1641" height="950" alt="image" src="https://github.com/user-attachments/assets/897314dd-1779-4f87-8004-6860186220df" />
+
 
 
 
@@ -59,7 +61,8 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 
 ### Page 3: Reviews, Delivery Speed & Freight Impact
 
-<img width="1642" height="952" alt="image" src="https://github.com/user-attachments/assets/f4109ab8-85f5-4070-ba43-7209c2069cf0" />
+<img width="1642" height="947" alt="image" src="https://github.com/user-attachments/assets/4703cbf0-0e39-46ea-93e1-94b8e55b9114" />
+
 
 
 * **Key Takeaway:** Overall CSAT is **77.73%** (**56K** 5-star reviews), but **Late Delivery Impact** on bad reviews spiked from **23.03% (2017)** to **31.19% (2018)**. Remote routes (>1,500 km) take **3× longer** (**20.5 vs. 7.5 days**) and carry a **45%+ freight ratio**.
@@ -119,7 +122,7 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 - **Power BI Desktop & DAX:** Galaxy Schema data modeling (4 Fact and 4 Dimension tables with `1:*` single-directional relationships), Power Query (`M`), custom DAX measures (CSAT %, Late Delivery Impact, CLV, Repeat Purchase Rate), and interactive 3-page report design.
 - **dbdiagram.io:** Entity-Relationship Diagram (ERD) design and Galaxy Schema architecture documentation.
 - **Microsoft Excel:** Initial CSV data exploration, schema inspection, and summary metric cross-verification.
-- **AI Tools:** Used as a workflow collaborator to structure Markdown documentation, refine business storytelling, and validate analytical framing.
+- **AI Tools:** Used as a workflow collaborator for brainstorming analytical ideas, optimizing DAX formulas, structuring Markdown documentation, and refining business storytelling.
 
 ---
 
@@ -133,5 +136,8 @@ Aspiring Data Analyst | Excel • SQL • Power BI • Python • ML
 - **Email:** vijayutnoori2007@gmail.com  
 
 > **Feedback Welcome:** I am always looking to improve my data modeling, SQL optimization, and dashboard storytelling. If you spot any area where this analysis or dashboard design could be stronger, please feel free to open an issue or reach out directly!
+
+Thank You
+
 
 
