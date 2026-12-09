@@ -120,7 +120,6 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 
 - **SQL Server (T-SQL):** End-to-end Medallion Architecture (`Bronze`, `Silver`, `Gold`), data type validation, geolocation deduplication, Haversine distance calculations (`km`), CTEs, window functions, and SQL-to-Power BI reconciliation scripts.
 - **Power BI Desktop & DAX:** Galaxy Schema data modeling (4 Fact and 4 Dimension tables with `1:*` single-directional relationships), Power Query (`M`), custom DAX measures (CSAT %, Late Delivery Impact, CLV, Repeat Purchase Rate), and interactive 3-page report design.
-- **dbdiagram.io:** Entity-Relationship Diagram (ERD) design and Galaxy Schema architecture documentation.
 - **Microsoft Excel:** Initial CSV data exploration, schema inspection, and summary metric cross-verification.
 - **AI Tools:** Used as a workflow collaborator for brainstorming analytical ideas, optimizing DAX formulas, structuring Markdown documentation, and refining business storytelling.
 
