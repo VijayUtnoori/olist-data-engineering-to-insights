@@ -71,7 +71,7 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 
 ---
 
-## 4. 10 Critical Business Questions & Data Proof
+## 4. 11 Critical Business Questions & Data Proof
 
 | # | Critical Question | What the Data Says | Exact Proof (Source) |
 | :--- | :--- | :--- | :--- |
@@ -85,6 +85,8 @@ The Power BI report (`Dashboards/power_bi(.pbix)/`) and exported reports (`Dashb
 | **8** | **Which regions suffer the widest satisfaction gap?** | Buyers outside Southeast/South experience noticeably worse fulfillment reliability. | **Southeast** earns **59.8%** 5-star reviews (**13.7%** low scores), while **Northeast** drops to **51.5%** 5-star (**18.4%** low scores) *(SQL Q3)*. |
 | **9** | **When did Olist's delivery network break down hardest?** | Post-Black Friday volume in Q4 2017 overloaded carriers in Q1 2018 across Brazil. | After the **Nov 2017 spike (R$ 1.16M)** *(Page 1)*, **Q1 2018** late deliveries hit **19.17%** in North (rating fell to **3.49**) and **21.17%** in Northeast (**3.64**) *(SQL Q6)*. |
 | **10** | **Did higher freight prices in mid-2018 block recovery?** | No. Fixing delivery delays restored ratings even as shipping prices increased. | From **Q1 to Q3 2018**, North freight rose **R$ 41.39 → R$ 48.86**, but cutting delays (**19.17% → 3.05%**) lifted ratings from **3.49 to 4.37** *(SQL Q6)*. |
+| **11** | **Do late first-order deliveries or high freight costs explain why ~97% never reorder?** | No. First-order delays and shipping fees are nearly identical across one-time and repeat buyers, likely pointing instead to marketplace channel structure. | Late 1st delivery = **7.90%** (One-Time: **7,084 / 89,619**) vs. **6.64%** (Repeat: **183 / 2,757**); median 1st-order freight = **R$ 17.20** (**22.44%** ratio) vs. **R$ 16.79** (**23.25%** ratio) |
+
 
 ---
 
